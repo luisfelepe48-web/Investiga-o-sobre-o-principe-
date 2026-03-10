@@ -2,6 +2,9 @@
 O notebooklm foi criado sobre Nicolau Maquiavel e sua obra "O príncipe". O intuito é conhecer o homem por trás das escrita de um dos mais conhecido manuais de sobrevivência do mundo, as fontes incluem, o audibook do livro, vídeos contendo resumos e lições tiradas por alguns leitores, e alguns linkes sobre a biografia do autor
 # 📚 NotebookLM – Estudo sobre Nicolau Maquiavel e *O Príncipe*
 
+# Link para acesso ao notebook 
+https://notebooklm.google.com/notebook/9fa96540-3709-4431-a263-97c9c9a1aab3
+
 ## 1. Contexto e Objetivos
 
 Este repositório documenta um estudo realizado no **NotebookLM** sobre **Nicolau Maquiavel** e sua obra mais conhecida, *O Príncipe*.  
